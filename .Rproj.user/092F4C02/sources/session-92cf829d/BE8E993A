@@ -1,0 +1,26 @@
+{
+    "id": "BE8E993A",
+    "path": "D:/R/CREE PACKAGES/PROJET1/R/evapotranspiration.R",
+    "project_path": "R/evapotranspiration.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1779531358024.0,
+    "source_on_save": false,
+    "relative_order": 4,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "64,19",
+        "scrollLine": "56"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1779531584,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1779531584638,
+    "read_only": false,
+    "read_only_alternatives": []
+}

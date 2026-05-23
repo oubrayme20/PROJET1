@@ -1,0 +1,26 @@
+{
+    "id": "BE8932D4",
+    "path": "D:/R/CREE PACKAGES/PROJET1/R/NDVI.R",
+    "project_path": "R/NDVI.R",
+    "type": "r_source",
+    "hash": "671232977",
+    "contents": "",
+    "dirty": false,
+    "created": 1779531573674.0,
+    "source_on_save": false,
+    "relative_order": 6,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "60,0",
+        "scrollLine": "45"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1779531582,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1779531582066,
+    "read_only": false,
+    "read_only_alternatives": []
+}
